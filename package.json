@@ -1,0 +1,11 @@
+{
+  "name": "tradeanalyser",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix trading-dashboard run dev --",
+    "start": "npm --prefix trading-dashboard run start --",
+    "build": "npm --prefix trading-dashboard run build",
+    "preview": "npm --prefix trading-dashboard run preview",
+    "lint": "npm --prefix trading-dashboard run lint"
+  }
+}
